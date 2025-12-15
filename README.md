@@ -1,0 +1,1 @@
+This program recieves an image and transforms it into ASCII art, printing the result to the terminal.
